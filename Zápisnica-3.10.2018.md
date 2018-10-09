@@ -1,20 +1,20 @@
 # Zápisnica stretnutia tímu
 
-**datum**: 3\. októbra 2018
+**dátum**: 3\. októbra 2018
 
 **čas**: 16:00
 
-**pritomni**: vsetky clenovia timu
+**prítomní**: všetky členovia tímu
 
 ## Agenda
-* Ujasnenie si roli clenov timu
-* Diskusia o ziskanej inforacii na prvom stretnuti so zadavatelom
-* Zoznamenie sa so strukturou Katalogu poziadaviek
+* Ujasnenie si roli členov tímu
+* Diskusia o získanej informácii na prvom stretnutí so zadávateľom
+* Zoznámenie sa so štruktúrou Katalógu požiadaviek
 * Naplánovanie práce do ďalšieho stretnutia
 
-## Vysledky stretnutia
-* Prediskutovanie bodov agendy a splnenie uvedenych v nej uloh
+## Výsledky stretnutia
+* Prediskutovanie bodov agendy a splnenie uvedených v nej úloh
 
-## Naplanovane ulohy
-* rozdelenie si slovanskych jazykov, pre ktore budeme programovat rozdelenie na slabiky, medzi clenami timu
+## Naplánovane úlohy
+* rozdelenie si slovanských jazykov, pre ktoré budeme programovať rozdelenie na slabiky, medzi členmi tímu
 * [Issue #2](../issues/2)
