@@ -15,4 +15,6 @@
 * ...
 
 ## Naplánovane úlohy
-* zistit ci je povine robit spustatelnu v iOS aplikaciu
+* Kazdy napise pridelenu mu cast Katalogu poziadaviek do vecera 12\. októbra 2018
+* Zistit ci je povine robit spustatelnu v iOS aplikaciu
+* Preskumat a zistit ake su mozne jazyky vyvoja aplikacii
