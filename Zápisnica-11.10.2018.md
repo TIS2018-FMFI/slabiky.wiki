@@ -4,17 +4,18 @@
 
 **čas**: 15:00
 
-**prítomní**: ...
+**prítomní**: všetky členovia tímu
 
 ## Agenda
-* Rozdelenie uloh medzi clenmi timu pre vytvaranie Katalogu poziadaviek
+* Rozdelenie úloh medzi členmi tímu pre vytváranie Katalógu požiadaviek
 * Zoznámenie sa so štruktúrou Katalógu požiadaviek
 * Naplánovanie práce do ďalšieho stretnutia
 
 ## Výsledky stretnutia
-* ...
+* Prediskutovanie bodov agendy a splnenie uvedených v nej úloh
+* Vysvetlili sme si význam bodov štruktúry Katalógu požiadaviek
 
 ## Naplánovane úlohy
-* Kazdy napise pridelenu mu cast Katalogu poziadaviek do vecera 12\. októbra 2018
-* Zistit ci je povine robit spustatelnu v iOS aplikaciu
-* Preskumat a zistit ake su mozne jazyky vyvoja aplikacii
+* Každý napíše pridelenú mu časť Katalógu požiadaviek do večera 12\. októbra 2018
+* Zistiť ci je povinné robiť spustiteľnú v iOS aplikáciu
+* Preskúmať a zistiť aké sú možne jazyky vývoja aplikácii vhodne pre požiadane platformy
