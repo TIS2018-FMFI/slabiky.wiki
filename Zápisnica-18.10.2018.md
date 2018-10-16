@@ -4,10 +4,11 @@
 
 **čas**: 15:00
 
-**prítomní**: všetky členovia tímu
+**prítomní**: 
 
 ## Agenda
 * Zoznamenie sa s požiadavkami na 3. výstup - Návrh aplikacie
+* Planovanie 
 * Prediskutovanie návrhnutých jazykov vývoja aplikácii
 * Naplánovanie práce do ďalšieho stretnutia
 
@@ -15,4 +16,4 @@
 * 
 
 ## Naplánovane úlohy
-* 
+* [Issue #3](../issues/3)
