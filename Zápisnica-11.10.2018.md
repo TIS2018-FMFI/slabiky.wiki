@@ -19,11 +19,11 @@
 
 ## Naplánovane úlohy
 * Každý napíše pridelenú mu časť Katalógu požiadaviek do večera 12\. októbra 2018 do zdieľaného online dokumentu
-    * 1\. časť - *Michal*
-    * 2\. časť - *Tamara*
-    * 3\. časť - *Julia*
-    * Spojenie časti do jedného dokumentu, kontrola a formátovanie výsledku - *Pavol*
-* Napísanie podrobných poznámok zo stretnutia so zadávateľom - *Julia*
-* Napísanie zoznamu požiadaviek - *Julia*
+    * 1\. časť - **Michal**
+    * 2\. časť - **Tamara**
+    * 3\. časť - **Julia**
+    * Spojenie časti do jedného dokumentu, kontrola a formátovanie výsledku - **Pavol**
+* Napísanie podrobných poznámok zo stretnutia so zadávateľom - **Julia**
+* Napísanie zoznamu požiadaviek - **Julia**
 * Zistiť ci je povinné robiť spustiteľnú v iOS aplikáciu
 * Preskúmať a zistiť aké sú možne jazyky vývoja aplikácii vhodne pre požiadane platformy
