@@ -1,10 +1,10 @@
 # Zápisnica stretnutia tímu
 
-**dátum**: 3\. októbra 2018
+**dátum**: 3\. október 2018
 
 **čas**: 16:00
 
-**prítomní**: všetky členovia tímu
+**prítomní**: všetci členovia tímu
 
 ## Agenda
 * Ujasnenie si roli členov tímu
