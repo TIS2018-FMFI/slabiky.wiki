@@ -26,7 +26,7 @@
 * Aplikácia bude responzívna a mobile friendly
 
 ## Naplánovane úlohy (do pondelka, 22\. októbra 2018)
-* Finálna kontrola, formátovanie a posielanie zadávatelovi Katalógu požiadaviek - **Julia**
+* Finálna kontrola, formátovanie a posielanie zadávatelovi Katalógu požiadaviek -**Pavol**, **Julia**
 * Úprava 1. časti Katalógu požiadaviek podľa poznámok z posledného stretnutia s cvičiacim - **Michal**
 * Rozdelenie úloh pre prácu nad *Návrhom systému*: [Issue #3](../issues/3)
     * návrh používateľského rozhrania - **Michal**
