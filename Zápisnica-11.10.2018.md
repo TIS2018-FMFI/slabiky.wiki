@@ -12,7 +12,7 @@
 * Naplánovanie práce do ďalšieho stretnutia
 
 ## Výsledky stretnutia
-* Prediskutovanie bodov agendy a splnenie uvedených v nej úloh
+* Prediskutovanie bodov agendy a splnenie uvedených úloh
 * Vysvetlili sme si význam bodov štruktúry Katalógu požiadaviek
 * Dohodli sme sa na postupe vytvárania Katalógu požiadaviek
 * Prediskutovali sme vytvorené dokumenty s poznámkami zo stretnutia a zoznamom požiadaviek
