@@ -13,7 +13,7 @@
 * Naplánovanie práce do ďalšieho stretnutia
 
 ## Výsledky stretnutia
-* Prediskutovanie bodov agendy a splnenie uvedených v úloh
+* Prediskutovanie bodov agendy a splnenie uvedených úloh
 
 ## Naplánovane úlohy
 * rozdelenie si slovanských jazykov, pre ktoré budeme programovať rozdelenie na slabiky, medzi členmi tímu
