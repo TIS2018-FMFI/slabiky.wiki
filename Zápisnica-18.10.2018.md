@@ -1,10 +1,10 @@
 # Zápisnica stretnutia tímu
 
-**dátum**: 18\. októbra 2018
+**dátum**: 18\. október 2018
 
 **čas**: 15:00
 
-**prítomní**: všetky členovia tímu
+**prítomní**: všetci členovia tímu
 
 ## Agenda
 * Zoznamenie sa s požiadavkami na 3. výstup - Návrh aplikacie
