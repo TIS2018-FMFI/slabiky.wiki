@@ -1,10 +1,10 @@
 # Zápisnica stretnutia tímu
 
-**dátum**: 11\. októbra 2018
+**dátum**: 11\. október 2018
 
 **čas**: 15:00
 
-**prítomní**: všetky členovia tímu
+**prítomní**: všetci členovia tímu
 
 ## Agenda
 * Rozdelenie úloh medzi členmi tímu pre vytváranie Katalógu požiadaviek
