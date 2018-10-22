@@ -29,7 +29,7 @@
 * Finálna kontrola, formátovanie a posielanie zadávateľovi Katalógu požiadaviek -**Pavol**, **Julia**
 * Úprava 1. časti Katalógu požiadaviek podľa poznámok z posledného stretnutia s cvičiacim - **Michal**
 * Rozdelenie úloh pre prácu nad *Návrhom systému*: [Issue #3](../issues/3)
-    * návrh používateľského rozhrania - **Michal**
+    * [Issue #13](../issues/13): návrh používateľského rozhrania - **Michal**
         > elementy použ. rozhr.: text field, select jazykov, select kódovania, nahrávanie súboru
     * [Issue #4](../issues/4): návrh štruktúry, popis konfiguračného súboru; vyčlenenie spoločných funkcií podporovaných jazykov - **Tamara**
     * návrh technológií pre backend aplikácií - vyskúšať použiť PHP pre spustenie Python programu a vytváranie upload formuláru - **Pavol**
