@@ -10,7 +10,8 @@
 
 ## Zápisnice stretnutí tímu:
 
-- [25\. októbra 2018](../wiki/Zápisnica-25.10.2018)
-- [18\. októbra 2018](../wiki/Zápisnica-18.10.2018)
-- [11\. októbra 2018](../wiki/Zápisnica-11.10.2018)
-- [3\. októbra 2018](../wiki/Zápisnica-03.10.2018)
+- [8\. novembra 2018](../wiki/Zápisnica-2018.11.08)
+- [25\. októbra 2018](../wiki/Zápisnica-2018.10.25)
+- [18\. októbra 2018](../wiki/Zápisnica-2018.10.18)
+- [11\. októbra 2018](../wiki/Zápisnica-2018.10.11)
+- [3\. októbra 2018](../wiki/Zápisnica-2018.10.03)
