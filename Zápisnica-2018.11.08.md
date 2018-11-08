@@ -4,18 +4,16 @@
 
 **čas**: 15:00
 
-**prítomní**: 
+**prítomní**: všetci členovia tímu
 
 ## Agenda
-* Navrh:
-    * navrhnúť ako urobiť implementáciu systému viac OOP
-* Testovacie scenare:
-    * kto bude ako prispevat do napisania testoacich scenarov
-* Implementacia:
-    * kto bude implementovat/testovat aky modul
-    * ako byde vyzerat framework pre moduly
-* Aku strukturu budu mat pridane na github subory
+* Návrh: navrhnúť spôsob, ako urobiť implementáciu systému viac objektovo orientovanou (ďalej: OO)
 
 ## Výsledky stretnutia
+* Prediskutovanie bodov agendy a splnenie uvedených úloh
+* **Julia** navrhla OO štruktúru projektu, triedy a ich obsah
+* Prediskutovali sme, ako tato štruktúra ovplyvni moduly
+* Zhodli sme sa na výslednej OO štruktúre systému
 
-## Naplánovane úlohy
+## Naplánované úlohy
+* Úprava textu Návrhu podľa poznámok cvičiaceho a navrhnutej OO štruktúry
