@@ -32,8 +32,7 @@
     * Issue #32: Čítací modul - **Tamara**
     * Issue #33: Upravovací modul - **Tamara**
     * Issue #34: Slabikovací modul - **Julia**
-    * Issue #35: Zápis neslabikového textu - **Mišo**
+    * Issue #35: Zápis naslabikovaného textu - **Mišo**
     * Issue #36: Počítací modul - **Julia**
-    * Issue #37: Zápis postupnosťí dĺžok - **Mišo**
     * Issue #38: Výsledkový modul - **Mišo**
-    * Issue #39: Zápis do tabuliek - **Mišo**
+    * Issue #39: Zápis tabuliek - **Mišo**
