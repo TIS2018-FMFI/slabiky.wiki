@@ -20,6 +20,13 @@
     * Sequence Diagram: posunúť začiatok pre Backend - **Tamara**
     * Component Diagram: upraviť názvy - **Tamara**
     * premenovať výskyty názvov podtried triedy Word - **Tamara**, **Julia**, **Michal**
+        > WordRaw -> TextPunctuation
+
+        > WordPhonotypes -> TextPhonotypes
+
+        > WordSyllables -> SyllablesPhonotypes
+
+        > WordLengths -> SyllablesLengths
     * slovný popis konfiguračného súboru - **Julia**
     * po vykonaní týchto úloh: 
         * merge'núť vetvy s master'om
