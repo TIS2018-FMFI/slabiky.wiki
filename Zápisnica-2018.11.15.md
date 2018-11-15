@@ -4,16 +4,36 @@
 
 **čas**: 15:00
 
-**prítomní**:
+**prítomní**: všetci členovia tímu
 
 ## Agenda
-* Testovacie scenare:
-    * kto bude ako prispevat do napisania testoacich scenarov
-* Implementacia:
-    * kto bude implementovat/testovat aky modul
-    * ako byde vyzerat framework pre moduly
-* Aku strukturu budu mat pridane na github subory
+* Testovacie scenáre: kto bude ako prispievať do napísania testovacích scenárov
+* Návrh: aké zmeny treba urobiť
 
 ## Výsledky stretnutia
+* Prediskutovanie bodov agendy a splnenie uvedených úloh
 
-## Naplánovane úlohy
+## Naplánované úlohy
+* Návrh (do pondelka, 19\. novembra 2018):
+    * Class Diagram: premenovať podtriedy triedy Word - **Tamara**
+    * Sequence Diagram: spojiť dva diagramy pomocou *alt* - **Tamara**
+    * Sequence Diagram: posunúť začiatok pre Backend - **Tamara**
+    * Component Diagram: upraviť názvy - **Tamara**
+    * premenovať výskyty názvov podtried triedy Word - **všetci**
+    * slovný popis konfiguračného súboru - **Julia**
+    * po vykonaní týchto úloh: 
+        * merge'núť vetvy s master'om
+        * skontrolovať, okomentovať a zatvoriť súvisiace issues
+* Testovacie scenáre (začať do pondelka, 19\. novembra 2018):
+    * Issue #28: získať od zadávateľa príklady problémových vstupov - **Julia**
+    * Issue #29: Frontend webovej aplikácie - **Pavol**
+    * Issue #30: Backend webovej aplikácie - **Pavol**
+    * Issue #31: Spúšťací a ukončovací modul - **Pavol**
+    * Issue #32: Čítací modul - **Tamara**
+    * Issue #33: Upravovací modul - **Tamara**
+    * Issue #34: Slabikovací modul - **Julia**
+    * Issue #35: Zápis neslabikového textu - **Mišo**
+    * Issue #36: Počítací modul - **Julia**
+    * Issue #37: Zápis postupnosť dĺžok - **Mišo**
+    * Issue #38: Výsledkový modul - **Mišo**
+    * Issue #39: Zápis do tabuliek - **Mišo**
