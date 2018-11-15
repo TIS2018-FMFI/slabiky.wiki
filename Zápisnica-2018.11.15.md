@@ -19,7 +19,7 @@
     * Sequence Diagram: spojiť dva diagramy pomocou *alt* - **Tamara**
     * Sequence Diagram: posunúť začiatok pre Backend - **Tamara**
     * Component Diagram: upraviť názvy - **Tamara**
-    * premenovať výskyty názvov podtried triedy Word - **všetci**
+    * premenovať výskyty názvov podtried triedy Word - **Tamara**, **Julia**, **Michal**
     * slovný popis konfiguračného súboru - **Julia**
     * po vykonaní týchto úloh: 
         * merge'núť vetvy s master'om
