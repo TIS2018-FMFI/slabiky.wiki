@@ -15,4 +15,12 @@
 ## Výsledky stretnutia
 * Prediskutovanie bodov agendy a splnenie uvedených úloh
 
-## Naplánovane úlohy
+## Naplánované úlohy
+* Návrh:
+    * [Issue #40](../issues/40): Návrh modulu - **Pavol**
+    * [Issue #19](../issues/19): Upraviť Upravovací modul - **Tamara**
+    * [Issue #9](../issues/9): Upravť UML Diagramy - **Tamara**
+    * [Issue #4](../issues/4): Upraviť konfiguračné súbory - **Tamara**
+    * [Issue #42](../issues/42): Štruktúra a popís konfiguračných súborov - **Julia**
+* Testovacie scenáre
+    * [Issue #41](../issues/41): Testovacie scenare: Zvukový modul
