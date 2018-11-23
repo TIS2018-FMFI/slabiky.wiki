@@ -22,5 +22,6 @@
     * [Issue #9](../issues/9): Upraviť UML Diagramy - **Tamara**
     * [Issue #4](../issues/4): Upraviť konfiguračné súbory - **Tamara**
     * [Issue #42](../issues/42): Štruktúra a popis konfiguračných súborov - **Julia**
+    * Aktualizovať výsledný dokument Návrhu - **Julia**
 * Testovacie scenáre
     * [Issue #41](../issues/41): Testovacie scenáre: Zvukový modul
