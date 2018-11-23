@@ -17,10 +17,10 @@
 
 ## Naplánované úlohy
 * Návrh:
-    * [Issue #40](../issues/40): Návrh modulu - **Pavol**
-    * [Issue #19](../issues/19): Upraviť Upravovací modul - **Tamara**
-    * [Issue #9](../issues/9): Upravť UML Diagramy - **Tamara**
+    * [Issue #40](../issues/40): Návrh Zvukového modulu - **Pavol**
+    * [Issue #19](../issues/19): Upraviť návrh Upravovacieho modulu - **Tamara**
+    * [Issue #9](../issues/9): Upraviť UML Diagramy - **Tamara**
     * [Issue #4](../issues/4): Upraviť konfiguračné súbory - **Tamara**
-    * [Issue #42](../issues/42): Štruktúra a popís konfiguračných súborov - **Julia**
+    * [Issue #42](../issues/42): Štruktúra a popis konfiguračných súborov - **Julia**
 * Testovacie scenáre
-    * [Issue #41](../issues/41): Testovacie scenare: Zvukový modul
+    * [Issue #41](../issues/41): Testovacie scenáre: Zvukový modul
