@@ -14,6 +14,6 @@
 * Prediskutovanie bodov agendy a splnenie uvedených úloh
 * Dokončenie prace nad Zoznamom výnimiek a príkladov - **Julia**, **Michal**, **Tamara**
 
-## Naplánované úlohy (do ďalšieho stretnutia tímu 7. decembra 2019)
+## Naplánované úlohy (do ďalšieho stretnutia tímu 6. decembra 2019)
 * Pokračovanie na vytváraní testovacích scenárov - **všetci**
 * Prediskutovať problém so slabikovaním so zadávateľom **Julia**
